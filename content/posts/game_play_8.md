@@ -2,7 +2,7 @@
 title: "【ナナオリ】 レイド コルディン地下水路 (Abyss) 暗黒パーティで誓約攻略【七つの大罪：Origin】"
 summary: "コルディン地下水路 (Abyss) を暗黒パーティで攻略"
 date: 2026-11-21T00:00:00+09:00
-draft: false
+draft: true
 tags: ["Misc"]
 ---
 ## 初めに
